@@ -1,0 +1,50 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "100.30.74.60",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "aadd_2526_mysql",
+            "username": "alumno",
+            "database": "sakila",
+            "password": "dam1"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3333,
+            "driver": "MySQL",
+            "name": "aadd_2526_mysql",
+            "database": "sakila",
+            "username": "root",
+            "password": "Root2425"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3333,
+            "driver": "MySQL",
+            "name": "Practica6_Sakila",
+            "database": "sakila",
+            "username": "root",
+            "password": "Root2425"
+        }
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
+}
